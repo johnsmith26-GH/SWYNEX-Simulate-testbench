@@ -1,0 +1,3 @@
+ERROR: no test vectors in input
+SUMMARY total=0 pass=0 fail=0 rejected=0
+tb/tb_controller.v:86: $finish called at 0 (1ps)

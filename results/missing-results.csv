@@ -1,0 +1,2 @@
+case_id,reset,enable,input_a,input_b,expected,observed,status
+S01,0,1,1,,0,,REJECTED

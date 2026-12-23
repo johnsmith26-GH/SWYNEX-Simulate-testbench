@@ -1,0 +1,19 @@
+VCD info: dumpfile results/wave.vcd opened for output.
+T01 PASS expected=0 observed=0
+T02 PASS expected=0 observed=0
+T03 PASS expected=0 observed=0
+T04 PASS expected=0 observed=0
+T05 PASS expected=0 observed=0
+T06 PASS expected=0 observed=0
+T07 PASS expected=0 observed=0
+T08 PASS expected=1 observed=1
+T09 PASS expected=0 observed=0
+T10 PASS expected=0 observed=0
+T11 PASS expected=0 observed=0
+T12 PASS expected=0 observed=0
+T13 PASS expected=0 observed=0
+T14 PASS expected=0 observed=0
+T15 PASS expected=0 observed=0
+T16 PASS expected=0 observed=0
+SUMMARY total=16 pass=16 fail=0 rejected=0
+tb/tb_controller.v:86: $finish called at 160000 (1ps)
