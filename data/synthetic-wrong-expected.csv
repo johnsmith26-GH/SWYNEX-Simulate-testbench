@@ -1,0 +1,2 @@
+case_id,reset,enable,input_a,input_b,expected_output
+S03,1,1,1,1,1
