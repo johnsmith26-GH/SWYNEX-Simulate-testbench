@@ -1,0 +1,6 @@
+test_id	test_case	expected	observed	pass_fail	evidence
+T01	Normal input	16 vectors match	16 pass / 0 fail / 0 rejected	PASS	results/practice.log
+T02	Missing input (input_b blank)	Row rejected and not defaulted	S01 REJECTED	PASS	results/missing.log
+T03	Constraint violation (input_a=2)	Row rejected	S02 REJECTED	PASS	results/violation.log
+T04	Wrong expected value (checker self-test)	Testbench reports FAIL	S03 FAIL expected=1 observed=0	PASS	results/wrong-expected.log
+T05	Empty file (header only)	Error reported	ERROR: no test vectors	PASS	results/empty.log
